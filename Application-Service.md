@@ -32,7 +32,7 @@ Request:
 {
   "first_name": "string",
   "last_name": "string",
-  "username": "string, unique",
+  "username": "string",
   "email": "string",
   "response": "string"
 }
