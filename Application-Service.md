@@ -26,6 +26,7 @@ Request: Requires JWT
 Request: Requires JWT
 
 `POST /apps`
+Request:
 ```
 {
   "first_name": "string",
