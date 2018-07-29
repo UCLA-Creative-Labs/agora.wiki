@@ -1,5 +1,3 @@
-Welcome to the agora wiki!
-
 # Authentication
 Required for all `GET` routes
 
