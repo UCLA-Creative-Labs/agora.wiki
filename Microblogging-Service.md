@@ -11,7 +11,7 @@ Required for all routes
   "response": "string",
   "created_at": "date",
   "updated_at": "date"
-}```
-
+}
+```
 # Blogging service
 
