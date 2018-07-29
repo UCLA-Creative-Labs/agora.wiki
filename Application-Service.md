@@ -18,12 +18,15 @@ Required for all `GET` routes
 # /apps
 
 `GET /apps`
+
 Request: Requires JWT
 
 `GET /apps/:username`
+
 Request: Requires JWT
 
 `POST /apps`
+
 Request:
 ```
 {
