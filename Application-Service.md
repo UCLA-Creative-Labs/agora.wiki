@@ -21,6 +21,14 @@ Required for all `GET` routes
 
 Request: Requires JWT
 
+```
+{
+  "offset": "number" <defaults to 0>,
+  "limit": "number" <defaults to 10>,
+  "filter": "string" <defaults to 'any'>
+}
+```
+
 `GET /apps/:username`
 
 Request: Requires JWT
