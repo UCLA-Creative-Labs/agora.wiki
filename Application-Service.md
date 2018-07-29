@@ -11,7 +11,7 @@ Request: Requires JWT
 `GET /apps/:username`
 Request: Requires JWT
 
-`POST /apps'
+`POST /apps`
 ```
 {
   "first_name": "string",
