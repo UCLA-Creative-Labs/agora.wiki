@@ -1,7 +1,7 @@
 Authentication
 Required for all routes
 
-Type
+```
 {
   "id": "integer, serial"
   "first_name": "string",
@@ -11,4 +11,4 @@ Type
   "response": "string",
   "created_at": "date",
   "updated_at": "date"
-}
+}```
