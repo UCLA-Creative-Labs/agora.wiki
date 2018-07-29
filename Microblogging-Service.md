@@ -13,5 +13,13 @@ Required for all routes
   "updated_at": "date"
 }
 ```
-# Blogging service
+# /blog
+
+`GET /blog`
+
+`POST /blog`
+
+`PUT /blog`
+
+`DELETE /blog`
 
