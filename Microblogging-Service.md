@@ -1,4 +1,4 @@
-Authentication
+# Authentication
 Required for all routes
 
 ```
@@ -12,3 +12,6 @@ Required for all routes
   "created_at": "date",
   "updated_at": "date"
 }```
+
+# Blogging service
+
