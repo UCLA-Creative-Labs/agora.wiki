@@ -28,9 +28,3 @@ Required for all routes
   "password": "string"
 }
 ```
-
-`POST /admin/project`
-```
-{
-}
-```
